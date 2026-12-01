@@ -1,0 +1,252 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <title>WEBSITE SDGS</title>
+        <meta name="viewport" content="width=device-width, initial-scale=1">
+        <link rel="stylesheet" href="index.css">
+        <link rel="stylesheet" href="theme.css">
+    </head>
+    <body class="home-page">
+        <div class="header">
+            <img src="header.png" alt="header">
+        </div>
+        <div class="topnav">
+                <a href="index.html"><img src="home.png" alt="home"></a>
+                <div class="dropdown">
+                    <button class="dropbtn"><img src="sdgspilihanku.png" alt="sdgs pilihanku"></button>
+                    <div class="dropdown-content">
+                        <a href="permasalahan_disekitarku.html"><img src="permasalahandisekitarku.png" alt="permasalahan disekitarku"></a>
+                        <div class="dropdown-submenu">
+                            <span class="submenu-trigger"><img src="kerjasamasdgs.png" alt="kerjasama sdgs"></span>
+                            <div class="submenu-content">
+                                <a href="kerjasama_bilateral.html"><img src="kerjasama bilateral.png" alt="kerjasama bilateral"></a>
+                                <a href="kerjasama_regional.html"><img src="kerjasamaregional.png" alt="kerjasama regional"></a>
+                                <a href="kerjasama_multilateral.html"><img src="kerjasamamultilateral.png" alt="kerjasama multilateral"></a>
+                                <a href="kerjasama_internasional.html"><img src="kerjasamainternasional.png" alt="kerjasama internasional"></a>
+                            </div>
+                        </div>
+                        <a href="pancasila_dlm_sdgs.html"><img src="pancasilasdgs.png" alt="pancasila dalam sdgs"></a>
+                    </div>
+                </div>
+                <div class="dropdown pembangunan-dropdown">
+                    <button class="dropbtn"><img src="pembangunanberkelanjutan.png" alt="pembangunan berkelanjutan"></button>
+                    <div class="dropdown-content">
+                        <a href="pembangunan_berkelanjutan.html"><img src="introduction.png" alt="introduction"></a>
+                        <a href="poster.html"><img src="poster.png" alt="poster"></a>
+                    </div>
+                </div>
+                <a href="aboutme.html"><img src="aboutme.png" alt="about me"></a>
+                <a href="dafpus.html"><img src="dafpus.png" alt="daftar pustaka"></a>
+        </div>
+
+        <main>
+            <div class="welcome">
+                <section class="welcome-card page-banner">
+                    <h1>🌎 Kenali SDGs, Jaga Laut Kita</h1>
+                    <p class="welcome-byline">Dhira • IX-2/18</p>
+
+                    <p><strong>Sustainable Development Goals (SDGs)</strong> adalah tujuan bersama yang membantu negara-negara membangun kehidupan yang lebih baik dan berkelanjutan. Di website ini, kita akan melihat bagaimana tujuan global tersebut dekat dengan kehidupan sehari-hari, terutama melalui kebiasaan menjaga kebersihan lingkungan dan laut.</p>
+
+                    <p>Indonesia tidak dapat menjaga laut sendirian. Sampah yang masuk ke sungai bisa terbawa ke laut, sementara arus laut menghubungkan berbagai wilayah dan negara. Karena itu, masyarakat, pemerintah, dan negara lain perlu bertukar pengetahuan serta bekerja sama.</p>
+                </section>
+
+                <div class="section-heading">
+                    <p class="section-label">TUJUAN BERSAMA</p>
+                    <h2>Dari Kebiasaan Harian ke Perubahan Global</h2>
+                </div>
+
+                <section class="sdgs-info">
+                    <p class="section-label">KENALI TUJUAN KITA</p>
+                    <h2>Apa itu SDGs?</h2>
+                    <p class="section-note">(Sustainable Development Goals)</p>
+                    <p><strong>SDGs (Sustainable Development Goals)</strong> atau Tujuan Pembangunan Berkelanjutan adalah sebuah program pembangunan global yang disepakati oleh negara-negara anggota Perserikatan Bangsa-Bangsa (PBB) pada tahun 2015. SDGs bertujuan untuk menciptakan kehidupan yang lebih baik dan berkelanjutan bagi seluruh masyarakat di dunia melalui pembangunan yang memperhatikan aspek sosial, ekonomi, dan lingkungan.</p>
+                </section>
+            </div>
+
+            <div class="full-width-section section-pillars">
+                <div class="section-inner">
+                    <section class="pillars-panel">
+                        <p class="section-label">PILAR PEMBANGUNAN</p>
+                        <h2>4 Kelompok Utama SDGs</h2>
+                        <p class="section-note">Pilih salah satu logo untuk membalik kartu dan membaca ringkasan tujuannya</p>
+
+                    <div class="pillars-list">
+                        <div class="pillar-card pillar-sosial">
+                            <div class="pillar-title">
+                                <h3>Pilar Sosial</h3>
+                            </div>
+                            <div class="sdg-grid">
+                                <button type="button" class="sdg-card" data-goal="1" onclick="flipGoal(this, 1)" aria-label="Lihat SDG 1, Tanpa Kemiskinan">
+                                    <img src="gambarsdgs1.jpg" alt="SDG 1" onerror="this.style.display='none'; this.nextElementSibling.style.display='block';">
+                                    <span class="sdg-number">1</span>
+                                </button>
+                                <button type="button" class="sdg-card" onclick="flipGoal(this, 2)" aria-label="Lihat SDG 2, Tanpa Kelaparan">
+                                    <img src="gambarsdgs2.png" alt="SDG 2" onerror="this.style.display='none'; this.nextElementSibling.style.display='block';">
+                                    <span class="sdg-number">2</span>
+                                </button>
+                                <button type="button" class="sdg-card" onclick="flipGoal(this, 3)" aria-label="Lihat SDG 3, Kehidupan Sehat dan Sejahtera">
+                                    <img src="gambarsdgs3.png" alt="SDG 3" onerror="this.style.display='none'; this.nextElementSibling.style.display='block';">
+                                    <span class="sdg-number">3</span>
+                                </button>
+                                <button type="button" class="sdg-card" onclick="flipGoal(this, 4)" aria-label="Lihat SDG 4, Pendidikan Berkualitas">
+                                    <img src="gambarsdgs4.png" alt="SDG 4" onerror="this.style.display='none'; this.nextElementSibling.style.display='block';">
+                                    <span class="sdg-number">4</span>
+                                </button>
+                                <button type="button" class="sdg-card" onclick="flipGoal(this, 5)" aria-label="Lihat SDG 5, Kesetaraan Gender">
+                                    <img src="gambarsdgs5.png" alt="SDG 5" onerror="this.style.display='none'; this.nextElementSibling.style.display='block';">
+                                    <span class="sdg-number">5</span>
+                                </button>
+                            </div>
+                        </div>
+
+                        <div class="pillar-card pillar-ekonomi">
+                            <div class="pillar-title">
+                                <h3>Pilar Ekonomi</h3>
+                            </div>
+                            <div class="sdg-grid">
+                                <button type="button" class="sdg-card" onclick="flipGoal(this, 7)" aria-label="Lihat SDG 7, Energi Bersih dan Terjangkau">
+                                    <img src="gambarsdgs7.png" alt="SDG 7" onerror="this.style.display='none'; this.nextElementSibling.style.display='block';">
+                                    <span class="sdg-number">7</span>
+                                </button>
+                                <button type="button" class="sdg-card" onclick="flipGoal(this, 8)" aria-label="Lihat SDG 8, Pekerjaan Layak dan Pertumbuhan Ekonomi">
+                                    <img src="gambarsdgs8.png" alt="SDG 8" onerror="this.style.display='none'; this.nextElementSibling.style.display='block';">
+                                    <span class="sdg-number">8</span>
+                                </button>
+                                <button type="button" class="sdg-card" onclick="flipGoal(this, 9)" aria-label="Lihat SDG 9, Industri Inovasi dan Infrastruktur">
+                                    <img src="gambarsdgs9.png" alt="SDG 9" onerror="this.style.display='none'; this.nextElementSibling.style.display='block';">
+                                    <span class="sdg-number">9</span>
+                                </button>
+                                <button type="button" class="sdg-card" onclick="flipGoal(this, 10)" aria-label="Lihat SDG 10, Berkurangnya Kesenjangan">
+                                    <img src="gambarsdgs10.png" alt="SDG 10" onerror="this.style.display='none'; this.nextElementSibling.style.display='block';">
+                                    <span class="sdg-number">10</span>
+                                </button>
+                                <button type="button" class="sdg-card" onclick="flipGoal(this, 11)" aria-label="Lihat SDG 11, Kota dan Permukiman yang Berkelanjutan">
+                                    <img src="gambarsdgs11.png" alt="SDG 11" onerror="this.style.display='none'; this.nextElementSibling.style.display='block';">
+                                    <span class="sdg-number">11</span>
+                                </button>
+                            </div>
+                        </div>
+
+                        <div class="pillar-card pillar-lingkungan">
+                            <div class="pillar-title">
+                                <h3>Pilar Lingkungan</h3>
+                            </div>
+                            <div class="sdg-grid">
+                                <button type="button" class="sdg-card" onclick="flipGoal(this, 6)" aria-label="Lihat SDG 6, Air Bersih dan Sanitasi Layak">
+                                    <img src="gambarsdgs6.png" alt="SDG 6" onerror="this.style.display='none'; this.nextElementSibling.style.display='block';">
+                                    <span class="sdg-number">6</span>
+                                </button>
+                                <button type="button" class="sdg-card" onclick="flipGoal(this, 12)" aria-label="Lihat SDG 12, Konsumsi dan Produksi yang Bertanggung Jawab">
+                                    <img src="gambarsdgs12.png" alt="SDG 12" onerror="this.style.display='none'; this.nextElementSibling.style.display='block';">
+                                    <span class="sdg-number">12</span>
+                                </button>
+                                <button type="button" class="sdg-card" onclick="flipGoal(this, 13)" aria-label="Lihat SDG 13, Penanganan Perubahan Iklim">
+                                    <img src="gambarsdgs13.png" alt="SDG 13" onerror="this.style.display='none'; this.nextElementSibling.style.display='block';">
+                                    <span class="sdg-number">13</span>
+                                </button>
+                                <button type="button" class="sdg-card" onclick="flipGoal(this, 14)" aria-label="Lihat SDG 14, Ekosistem Lautan">
+                                    <img src="gambarsdgs14.png" alt="SDG 14" onerror="this.style.display='none'; this.nextElementSibling.style.display='block';">
+                                    <span class="sdg-number">14</span>
+                                </button>
+                                <button type="button" class="sdg-card" onclick="flipGoal(this, 15)" aria-label="Lihat SDG 15, Ekosistem Daratan">
+                                    <img src="gambarsdgs15.png" alt="SDG 15" onerror="this.style.display='none'; this.nextElementSibling.style.display='block';">
+                                    <span class="sdg-number">15</span>
+                                </button>
+                            </div>
+                        </div>
+
+                        <div class="pillar-card pillar-tata-kelola">
+                            <div class="pillar-title">
+                                <h3>Pilar Tata Kelola Hidup</h3>
+                            </div>
+                            <div class="sdg-grid">
+                                <button type="button" class="sdg-card" onclick="flipGoal(this, 16)" aria-label="Lihat SDG 16, Perdamaian Keadilan dan Kelembagaan yang Tangguh">
+                                    <img src="gambarsdgs16.png" alt="SDG 16" onerror="this.style.display='none'; this.nextElementSibling.style.display='block';">
+                                    <span class="sdg-number">16</span>
+                                </button>
+                                <button type="button" class="sdg-card" onclick="flipGoal(this, 17)" aria-label="Lihat SDG 17, Kemitraan untuk Mencapai Tujuan">
+                                    <img src="gambarsdgs17.png" alt="SDG 17" onerror="this.style.display='none'; this.nextElementSibling.style.display='block';">
+                                    <span class="sdg-number">17</span>
+                                </button>
+                            </div>
+                        </div>
+
+                    </div>
+                    </section>
+                </div>
+            </div>
+        </main>
+
+        <script>
+            const sdgGoals = {
+                1: ["SDG 1 — Tanpa Kemiskinan", "Mengurangi kemiskinan dan memperluas perlindungan sosial."],
+                2: ["SDG 2 — Tanpa Kelaparan", "Mengakhiri kelaparan, memperbaiki gizi, dan mendukung pertanian berkelanjutan."],
+                3: ["SDG 3 — Kehidupan Sehat dan Sejahtera", "Mendukung kesehatan dan kesejahteraan bagi semua usia."],
+                4: ["SDG 4 — Pendidikan Berkualitas", "Mewujudkan pendidikan bermutu dan kesempatan belajar sepanjang hayat."],
+                5: ["SDG 5 — Kesetaraan Gender", "Mewujudkan kesetaraan gender dan memberdayakan perempuan."],
+                6: ["SDG 6 — Air Bersih dan Sanitasi Layak", "Memastikan akses air bersih dan sanitasi yang aman."],
+                7: ["SDG 7 — Energi Bersih dan Terjangkau", "Memperluas akses energi yang terjangkau, andal, dan bersih."],
+                8: ["SDG 8 — Pekerjaan Layak dan Pertumbuhan Ekonomi", "Mendorong pekerjaan layak dan pertumbuhan ekonomi inklusif."],
+                9: ["SDG 9 — Industri, Inovasi, dan Infrastruktur", "Membangun infrastruktur tangguh dan mendukung inovasi."],
+                10: ["SDG 10 — Berkurangnya Kesenjangan", "Mengurangi kesenjangan di dalam dan antarnegara."],
+                11: ["SDG 11 — Kota dan Permukiman yang Berkelanjutan", "Mewujudkan kota yang aman, inklusif, dan berkelanjutan."],
+                12: ["SDG 12 — Konsumsi dan Produksi yang Bertanggung Jawab", "Menggunakan sumber daya secara bijak dan mengurangi limbah."],
+                13: ["SDG 13 — Penanganan Perubahan Iklim", "Mengambil tindakan untuk menghadapi perubahan iklim."],
+                14: ["SDG 14 — Ekosistem Lautan", "Melindungi laut dan menggunakan sumber dayanya secara berkelanjutan."],
+                15: ["SDG 15 — Ekosistem Daratan", "Melindungi ekosistem darat dan menjaga keanekaragaman hayati."],
+                16: ["SDG 16 — Perdamaian, Keadilan, dan Kelembagaan yang Tangguh", "Mendorong masyarakat damai dan akses terhadap keadilan."],
+                17: ["SDG 17 — Kemitraan untuk Mencapai Tujuan", "Memperkuat kemitraan global untuk mencapai tujuan SDGs."]
+            };
+
+            document.querySelectorAll(".sdg-card").forEach(function(button) {
+                const inner = document.createElement("span");
+                const front = document.createElement("span");
+                const back = document.createElement("span");
+                const title = document.createElement("span");
+                const description = document.createElement("span");
+                const hint = document.createElement("span");
+
+                inner.className = "sdg-card-inner";
+                front.className = "sdg-card-face sdg-card-front";
+                back.className = "sdg-card-face sdg-card-back";
+                title.className = "sdg-card-title";
+                description.className = "sdg-card-description";
+                hint.className = "sdg-card-hint";
+                hint.textContent = "Klik lagi untuk kembali";
+                back.setAttribute("aria-hidden", "true");
+                front.setAttribute("aria-hidden", "false");
+
+                while (button.firstChild) {
+                    front.appendChild(button.firstChild);
+                }
+
+                back.append(title, description, hint);
+                inner.append(front, back);
+                button.appendChild(inner);
+                button.setAttribute("aria-pressed", "false");
+            });
+
+            function flipGoal(button, goalNumber) {
+                const goal = sdgGoals[goalNumber];
+                if (!goal) {
+                    throw new RangeError("Nomor SDG tidak dikenal: " + goalNumber);
+                }
+                const front = button.querySelector(".sdg-card-front");
+                const back = button.querySelector(".sdg-card-back");
+                back.querySelector(".sdg-card-title").textContent = goal[0];
+                back.querySelector(".sdg-card-description").textContent = goal[1];
+                const isFlipped = button.classList.toggle("is-flipped");
+                button.setAttribute("aria-pressed", String(isFlipped));
+                front.setAttribute("aria-hidden", String(isFlipped));
+                back.setAttribute("aria-hidden", String(!isFlipped));
+                button.setAttribute(
+                    "aria-label",
+                    isFlipped
+                        ? goal[0] + ". " + goal[1] + " Klik lagi untuk kembali."
+                        : "Balik kartu untuk melihat info " + goal[0]
+                );
+            }
+        </script>
+        <footer class="site-footer">Dhira IX-2/18</footer>
+    </body>
+</html>

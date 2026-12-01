@@ -1,0 +1,710 @@
+:root {
+    color-scheme: light;
+    --ocean-deep: #064365;
+    --ocean-blue: #087ba0;
+    --ocean-teal: #18a5b4;
+    --ocean-bright: #48c4ce;
+    --ocean-foam: #eef9f8;
+    --ocean-mist: #d9f0f2;
+    --ocean-line: #b6dce1;
+    --ocean-ink: #173c54;
+    --ocean-muted: #4c7082;
+    --ocean-coral: #e88367;
+}
+
+body {
+    background: var(--ocean-foam);
+    color: var(--ocean-ink);
+}
+
+.header img {
+    max-height: 300px;
+    object-fit: cover;
+    object-position: center;
+}
+
+.topnav,
+.site-footer {
+    background: linear-gradient(100deg, #07456b 0%, #087ba0 54%, #18a5b4 100%);
+    color: #f4ffff;
+}
+
+.topnav > a:hover,
+.topnav > a:focus-visible,
+.topnav > .dropdown:hover,
+.topnav > .dropdown:focus-within {
+    background-color: rgba(224, 250, 250, 0.2);
+}
+
+.dropdown-content,
+.submenu-content {
+    border: 1px solid rgba(8, 123, 160, 0.2);
+    background: linear-gradient(140deg, #effafa, #dceff5);
+}
+
+.site-footer {
+    border-top: 3px solid var(--ocean-bright);
+    color: #f4ffff;
+}
+
+.welcome,
+.development-page,
+.problem-page,
+.cooperation-page,
+.pancasila-page,
+.poster-page,
+.references-page {
+    background:
+        radial-gradient(circle at 8% 10%, rgba(72, 196, 206, 0.2), transparent 25%),
+        radial-gradient(circle at 92% 78%, rgba(8, 123, 160, 0.1), transparent 30%),
+        linear-gradient(145deg, #eaf8f8 0%, #f5fbfb 58%, #e6f4f4 100%);
+    color: var(--ocean-ink);
+}
+
+.welcome-card,
+.coop-hero,
+.problem-hero,
+.pancasila-hero,
+.references-hero,
+.poster-intro,
+.development-hero,
+.problem-conclusion {
+    background:
+        linear-gradient(145deg, #ffffff 0%, #f6fcfc 100%) padding-box,
+        linear-gradient(135deg, #4bc7d0 0%, #087ba0 100%) border-box;
+}
+
+.pillars-panel {
+    background:
+        radial-gradient(circle, rgba(8, 123, 160, 0.1) 1px, transparent 1.5px) 0 0 / 14px 14px,
+        linear-gradient(145deg, #ffffff 0%, #f6fcfc 100%) padding-box,
+        linear-gradient(135deg, #4bc7d0 0%, #087ba0 100%) border-box;
+}
+
+.coop-intro,
+.coop-case,
+.coop-impact,
+.problem-card,
+.pancasila-card,
+.reference-group,
+.concept-card {
+    background: linear-gradient(145deg, #ffffff 0%, #f7fcfc 100%);
+}
+
+.poster-artwork {
+    background:
+        linear-gradient(145deg, #ffffff 0%, #f6fcfc 100%) padding-box,
+        linear-gradient(135deg, #4bc7d0 0%, #087ba0 100%) border-box;
+}
+
+.sdgs-info {
+    background: linear-gradient(145deg, #ffffff 0%, #f7fcfc 100%);
+}
+
+.coop-hero,
+.coop-intro,
+.coop-case,
+.coop-impact,
+.problem-hero,
+.problem-card,
+.pancasila-hero,
+.pancasila-card,
+.references-hero,
+.reference-group,
+.poster-intro,
+.poster-artwork,
+.development-hero,
+.concept-card,
+.problem-conclusion {
+    border-color: var(--ocean-line);
+    box-shadow: 0 14px 32px rgba(6, 67, 101, 0.1);
+}
+
+.welcome h1,
+.sdgs-info h2,
+.pillars-panel h2,
+.coop-hero h1,
+.coop-intro h2,
+.coop-case h2,
+.coop-section h2,
+.coop-impact h2,
+.problem-hero h1,
+.problem-section-heading h2,
+.problem-conclusion h2,
+.pancasila-hero h1,
+.pancasila-section h2,
+.references-hero h1,
+.reference-group h2,
+.poster-intro h1,
+.development-hero h1,
+.concept-card h2,
+.concept-card h3 {
+    color: var(--ocean-deep);
+}
+
+.welcome .welcome-card h1,
+.welcome .welcome-card strong {
+    color: var(--ocean-deep);
+}
+
+.welcome .section-label {
+    background: #e0f3f5;
+    color: var(--ocean-blue);
+}
+
+.section-label,
+.problem-kicker,
+.problem-eyebrow,
+.coop-kicker,
+.coop-eyebrow,
+.pancasila-kicker,
+.pancasila-eyebrow,
+.references-kicker,
+.poster-kicker,
+.development-kicker,
+.concept-eyebrow {
+    color: var(--ocean-blue);
+}
+
+.welcome-byline,
+.coop-tags span,
+.coop-fact,
+.coop-topic span,
+.coop-sdg-note,
+.fact-number,
+.solution-icon,
+.action-impact,
+.about-kicker {
+    background: #e1f4f4;
+    color: var(--ocean-deep);
+}
+
+.coop-context,
+.reason-card,
+.sdg-connection-card,
+.problem-conclusion,
+.action-impact {
+    background: linear-gradient(130deg, #e3f5f4, #eaf5fa);
+}
+
+.sdgs-info p,
+.coop-intro > p:last-child,
+.coop-case-heading > p:last-child,
+.coop-section-heading > p:last-child,
+.coop-impact p,
+.problem-card p,
+.problem-conclusion > p:last-child,
+.references-hero > p:last-child,
+.reference-group ol,
+.concept-card p {
+    color: var(--ocean-muted);
+}
+
+.problem-hero .sdg3-badge,
+.connection-mark {
+    background: linear-gradient(140deg, var(--ocean-blue), var(--ocean-teal));
+}
+
+.coop-hero-image,
+.coop-topic,
+.measurement-item,
+.sustainability-pillar,
+.characteristic-item,
+.measurement-card {
+    border-color: var(--ocean-line);
+}
+
+.coop-content {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    align-items: stretch;
+}
+
+.pancasila-content,
+.development-content {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    align-items: start;
+    gap: clamp(20px, 3vw, 32px);
+}
+
+.pancasila-resolution,
+.action-section,
+.conventional-heading,
+.conventional-grid,
+.characteristics-card,
+.measurement-card,
+.sdgs-agenda-note {
+    grid-column: 1 / -1;
+}
+
+.development-definition,
+.sustainable-definition {
+    min-height: 100%;
+}
+
+.problem-facts-grid {
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+}
+
+.pillar-card {
+    display: grid;
+    grid-template-columns: minmax(190px, 0.65fr) minmax(0, 1.35fr);
+    align-items: center;
+    gap: clamp(14px, 2.5vw, 28px);
+}
+
+.coop-case,
+.coop-section,
+.coop-impact {
+    grid-column: 1 / -1;
+}
+
+.coop-context {
+    border: 1px solid var(--ocean-line);
+}
+
+.coop-topic {
+    background: linear-gradient(145deg, #ffffff, #f1fafa);
+}
+
+.coop-topic:nth-child(4n + 2) {
+    border-top-color: var(--ocean-teal);
+}
+
+.coop-topic:nth-child(4n + 3) {
+    border-top-color: var(--ocean-coral);
+}
+
+.coop-topic:nth-child(4n + 4) {
+    border-top-color: var(--ocean-blue);
+}
+
+.coop-country-list span,
+.reference-group a {
+    color: var(--ocean-blue);
+}
+
+.references-content {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+}
+
+.reference-group:last-child {
+    grid-column: 1 / -1;
+}
+
+.pillar-card {
+    border-color: var(--ocean-line);
+    border-left-color: var(--ocean-teal);
+    background: linear-gradient(145deg, #ffffff, #f0f9f9);
+}
+
+.pillar-sosial,
+.pillar-ekonomi,
+.pillar-lingkungan,
+.pillar-tata-kelola {
+    border-left-color: var(--ocean-teal);
+}
+
+.sdg-card {
+    perspective: 900px;
+    background: var(--ocean-deep);
+    transition: transform 650ms cubic-bezier(0.2, 0.75, 0.2, 1), box-shadow 180ms ease;
+}
+
+.sdg-card-inner {
+    position: relative;
+    display: block;
+    width: 100%;
+    height: 100%;
+    transform-style: preserve-3d;
+    transition: transform 850ms cubic-bezier(0.2, 0.8, 0.2, 1);
+}
+
+.sdg-card-face {
+    position: absolute;
+    inset: 0;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    overflow: hidden;
+    border-radius: inherit;
+    backface-visibility: hidden;
+}
+
+.sdg-card-front {
+    background: #ffffff;
+    transform: rotateY(0deg);
+}
+
+.sdg-card-back {
+    flex-direction: column;
+    gap: 5px;
+    box-sizing: border-box;
+    padding: clamp(7px, 1vw, 12px);
+    overflow: hidden;
+    background: linear-gradient(150deg, #07547a, #087fa2 60%, #16a1ae);
+    color: #ffffff;
+    text-align: center;
+    transform: rotateY(180deg);
+}
+
+.sdg-card-title {
+    font-size: clamp(0.64rem, 1.05vw, 0.84rem);
+    font-weight: 850;
+    line-height: 1.2;
+}
+
+.sdg-card-description {
+    font-size: clamp(0.55rem, 0.88vw, 0.7rem);
+    font-weight: 550;
+    line-height: 1.25;
+}
+
+.sdg-card-hint {
+    margin-top: auto;
+    color: #d3f5ef;
+    font-size: clamp(0.48rem, 0.75vw, 0.6rem);
+    font-weight: 700;
+}
+
+.sdg-card-back[aria-hidden="true"] {
+    visibility: hidden;
+}
+
+.sdg-card.is-flipped .sdg-card-inner {
+    transform: rotateY(180deg) rotateX(3deg);
+}
+
+.sdg-card:hover {
+    transform: scale(1.06);
+    box-shadow: 0 12px 24px rgba(6, 67, 101, 0.24);
+    z-index: 5;
+}
+
+.sdg-card img,
+.sdg-card .sdg-number {
+    position: absolute;
+    inset: 0;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+.sdg-card:focus-visible {
+    outline-color: var(--ocean-coral);
+}
+
+.sdg-card[data-goal="1"] {
+    background: #e5243b;
+}
+
+.sdg-grid {
+    grid-template-columns: repeat(5, minmax(0, 1fr));
+}
+
+.sdg-card {
+    width: 100%;
+}
+
+.pillar-card {
+    background:
+        linear-gradient(145deg, #ffffff 0%, #f5fbfb 100%);
+}
+
+.coop-context,
+.reason-card,
+.sdg-connection-card,
+.action-impact,
+.coop-sdg-note {
+    border-color: var(--ocean-line);
+    background: linear-gradient(130deg, #e1f4f4, #e9f4f8);
+}
+
+.reference-group li::marker,
+.solution-card li::marker {
+    color: var(--ocean-teal);
+}
+
+.header img,
+.coop-hero-image img {
+    border-radius: 0;
+}
+
+.coop-hero-image img {
+    aspect-ratio: 1.55;
+    object-fit: cover;
+}
+
+.coop-hero {
+    position: relative;
+    display: grid;
+    grid-template-columns: minmax(0, 1fr);
+    grid-template-areas: "cover";
+    min-height: clamp(410px, 48vw, 560px);
+    padding: 0;
+    overflow: hidden;
+    background: var(--ocean-deep);
+}
+
+.coop-hero-copy,
+.coop-hero-image {
+    grid-area: cover;
+}
+
+.coop-hero-copy {
+    position: relative;
+    z-index: 2;
+    align-self: end;
+    max-width: 850px;
+    padding: clamp(26px, 5vw, 60px);
+    color: #ffffff;
+}
+
+.coop-hero h1,
+.coop-hero .coop-lead {
+    color: #ffffff;
+}
+
+.coop-hero .coop-kicker {
+    color: #a7f2ef;
+}
+
+.coop-hero .coop-tags span {
+    border-color: rgba(255, 255, 255, 0.5);
+    background: rgba(239, 251, 250, 0.94);
+    color: var(--ocean-deep);
+}
+
+.coop-hero-image {
+    position: relative;
+    z-index: 0;
+    width: 100%;
+    height: 100%;
+    min-height: inherit;
+    padding: 0;
+    border: 0;
+    border-radius: 0;
+    background: var(--ocean-deep);
+    box-shadow: none;
+}
+
+.coop-hero-image::after {
+    position: absolute;
+    inset: 0;
+    background:
+        linear-gradient(90deg, rgba(4, 38, 57, 0.92), rgba(4, 38, 57, 0.58) 48%, rgba(4, 38, 57, 0.08)),
+        linear-gradient(0deg, rgba(4, 38, 57, 0.42), transparent 44%);
+    content: "";
+    pointer-events: none;
+}
+
+.coop-hero-image img {
+    position: absolute;
+    inset: 0;
+    width: 100%;
+    height: 100%;
+    aspect-ratio: auto;
+    border-radius: 0;
+    object-fit: cover;
+}
+
+.coop-hero-image figcaption {
+    position: absolute;
+    top: clamp(60px, 7vw, 82px);
+    right: 16px;
+    z-index: 2;
+    max-width: min(36%, 280px);
+    padding: 8px 11px;
+    border: 1px solid rgba(255, 255, 255, 0.3);
+    border-radius: 12px;
+    background: rgba(4, 38, 57, 0.72);
+    color: #ffffff;
+    font-size: 0.76rem;
+    line-height: 1.4;
+}
+
+@media (max-width: 760px) {
+    .coop-content,
+    .references-content,
+    .pancasila-content,
+    .development-content {
+        grid-template-columns: 1fr;
+    }
+
+    .coop-case,
+    .coop-section,
+    .coop-impact,
+    .reference-group:last-child,
+    .pancasila-resolution,
+    .action-section,
+    .conventional-heading,
+    .conventional-grid,
+    .characteristics-card,
+    .measurement-card,
+    .sdgs-agenda-note {
+        grid-column: auto;
+    }
+
+    .sdg-grid {
+        grid-template-columns: repeat(3, minmax(0, 1fr));
+    }
+
+    .pillar-card {
+        grid-template-columns: 1fr;
+    }
+
+    .problem-facts-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+
+    .coop-hero {
+        min-height: 440px;
+    }
+
+    .coop-hero-copy {
+        align-self: end;
+        padding: 24px;
+    }
+
+    .coop-hero-image figcaption {
+        top: 66px;
+        right: 10px;
+        max-width: 44%;
+        font-size: 0.68rem;
+    }
+}
+
+@media (max-width: 420px) {
+    .sdg-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+
+    .problem-facts-grid {
+        grid-template-columns: 1fr;
+    }
+}
+
+@media (prefers-reduced-motion: reduce) {
+    .sdg-card,
+    .sdg-card-inner {
+        transition-duration: 0.01ms;
+    }
+}
+
+body.home-page {
+    font-family: "Trebuchet MS", "Segoe UI", Arial, sans-serif;
+}
+
+body.home-page .site-footer {
+    font-family: inherit;
+}
+
+body.home-page .welcome {
+    font-family: inherit;
+}
+
+body.home-page .welcome,
+body.home-page .sdgs-info,
+body.home-page .pillars-panel,
+body.home-page .pillar-card,
+body.home-page .section-heading {
+    color: var(--ocean-ink);
+}
+
+body.home-page .welcome .welcome-card h1,
+body.home-page .welcome .welcome-card strong,
+body.home-page .sdgs-info h2,
+body.home-page .sdgs-info strong,
+body.home-page .section-heading h2,
+body.home-page .pillars-panel h2,
+body.home-page .pillar-title h3 {
+    color: var(--ocean-deep);
+}
+
+body.home-page .section-label,
+body.home-page .section-note {
+    color: var(--ocean-blue);
+}
+
+body.home-page .welcome .welcome-card > p:not(.welcome-byline),
+body.home-page .sdgs-info p,
+body.home-page .pillars-panel > .section-note {
+    color: var(--ocean-muted);
+}
+
+body.home-page .pillars-panel > .section-label {
+    background: linear-gradient(90deg, var(--ocean-deep), var(--ocean-blue), var(--ocean-teal));
+    background-clip: text;
+    -webkit-background-clip: text;
+    color: transparent;
+    -webkit-text-fill-color: transparent;
+}
+
+body.home-page .pillar-title h3::after {
+    background: linear-gradient(90deg, var(--ocean-blue), var(--ocean-teal));
+}
+
+body.home-page .sdg-card:focus-visible {
+    outline-color: var(--ocean-teal);
+}
+
+body.home-page .sdg-number {
+    color: var(--ocean-deep);
+}
+
+.page-banner {
+    position: relative;
+    overflow: hidden;
+    border: 0;
+    border-radius: 28px;
+    box-shadow: 0 18px 40px rgba(6, 67, 101, 0.18);
+}
+
+.page-banner:not(.coop-hero) {
+    background: linear-gradient(125deg, #063b5a, #075e7e 58%, #087ba0);
+    color: #ffffff;
+}
+
+.page-banner h1 {
+    color: #ffffff;
+}
+
+.page-banner > p,
+.page-banner .problem-subtitle,
+.page-banner .coop-lead,
+.page-banner .pancasila-lead,
+.page-banner .poster-question,
+.page-banner .sustainable-hero-copy > p:not(.sustainable-eyebrow) {
+    color: #e2f5f7;
+}
+
+.page-banner .section-label,
+.page-banner .problem-kicker,
+.page-banner .coop-kicker,
+.page-banner .pancasila-kicker,
+.page-banner .references-kicker,
+.page-banner .poster-kicker,
+.page-banner .development-kicker,
+.page-banner .sustainable-eyebrow,
+.page-banner .about-eyebrow {
+    color: #a7f2ef;
+}
+
+.page-banner .welcome-byline {
+    border: 1px solid rgba(255, 255, 255, 0.32);
+    background: rgba(255, 255, 255, 0.12);
+    color: #e2f5f7;
+}
+
+body.home-page .page-banner strong {
+    color: #ffffff;
+}
+
+body.home-page .welcome .page-banner h1,
+body.home-page .welcome .page-banner strong {
+    color: #ffffff;
+}
+
+body.home-page .welcome .page-banner > p:not(.welcome-byline) {
+    color: #e2f5f7;
+}
